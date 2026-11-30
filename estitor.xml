@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<listings generated="2026-11-30T09:29:14.586Z" count="882">
+<listings generated="2026-11-30T16:45:35.266Z" count="882">
   <agency>
     <name><![CDATA[Golden Key Real Estate]]></name>
     <email>goldenkey8@yandex.com</email>
@@ -39310,7 +39310,7 @@ The area between Kotor and Tivat remains one of the strategically interesting di
     <latitude>42.08649151484726</latitude>
     <longitude>19.126573216750828</longitude>
     <living_area_m2>51</living_area_m2>
-    <rooms>2</rooms>
+    <rooms>1</rooms>
     <bedrooms>1</bedrooms>
     <bathrooms>1</bathrooms>
     <year_built>2026</year_built>
@@ -39382,7 +39382,7 @@ Quick commissioning is one of the main advantages: the buyer avoids typical long
       <image><![CDATA[https://mdsoftware.fra1.digitaloceanspaces.com/properties/raw/87185a75-993e-4eb4-8d9b-147a025ad77e/variants/large.jpg]]></image>
       <image><![CDATA[https://mdsoftware.fra1.digitaloceanspaces.com/properties/raw/3a712cc1-7356-48c6-910d-04457c17dfb8/variants/large.jpg]]></image>
     </images>
-    <version>c906809992f7ca55</version>
+    <version>8a69754a41c27bec</version>
   </listing>
   <listing>
     <id>mdrealty:2844</id>
