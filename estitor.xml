@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<listings generated="2026-11-27T19:01:48.973Z" count="882">
+<listings generated="2026-11-30T09:29:14.586Z" count="882">
   <agency>
     <name><![CDATA[Golden Key Real Estate]]></name>
     <email>goldenkey8@yandex.com</email>
@@ -16829,11 +16829,11 @@ Completion of works May 2027.]]></description>
     <reference>548234</reference>
     <purpose>sale</purpose>
     <type>apartment</type>
-    <price currency="EUR">196000</price>
+    <price currency="EUR">280000</price>
     <country>ME</country>
     <city><![CDATA[Tivat]]></city>
     <location><![CDATA[Bonići, Tivat]]></location>
-    <living_area_m2>73</living_area_m2>
+    <living_area_m2>70</living_area_m2>
     <rooms>1</rooms>
     <bedrooms>1</bedrooms>
     <bathrooms>1</bathrooms>
@@ -16874,7 +16874,7 @@ Completion of works May 2027.]]></description>
       <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2F1c185a2c-1c24-4c21-903e-d55f81d4973d-lg.webp&output=jpg&q=85&w=1600&we]]></image>
       <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2F0335ed18-003b-406e-ab23-7f5b474b75a2-lg.webp&output=jpg&q=85&w=1600&we]]></image>
     </images>
-    <version>a734bd6d0bc7fafd</version>
+    <version>bcc4707c71f9a6d5</version>
   </listing>
   <listing>
     <id>estitor:548527</id>
