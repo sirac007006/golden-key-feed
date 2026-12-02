@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<listings generated="2026-11-30T16:45:35.266Z" count="882">
+<listings generated="2026-12-02T16:52:18.134Z" count="881">
   <agency>
     <name><![CDATA[Golden Key Real Estate]]></name>
     <email>goldenkey8@yandex.com</email>
@@ -53323,85 +53323,6 @@ FEATURES
       <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2022%2F08%2F9-Porto-Montenegro-Apartment-For-Rent.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
     </images>
     <version>fb9c51833bfc59f2</version>
-  </listing>
-  <listing>
-    <id>sothebys:teuta-penthouse-tivat</id>
-    <reference>900000188</reference>
-    <purpose>sale</purpose>
-    <type>apartment</type>
-    <price currency="EUR">3000000</price>
-    <country>ME</country>
-    <city><![CDATA[Tivat]]></city>
-    <location><![CDATA[Tivat, Porto Montenegro]]></location>
-    <living_area_m2>277</living_area_m2>
-    <rooms>4</rooms>
-    <bedrooms>4</bedrooms>
-    <bathrooms>4</bathrooms>
-    <view><![CDATA[Bay view]]></view>
-    <title lang="en"><![CDATA[Teuta Penthouse, Tivat]]></title>
-    <description lang="en"><![CDATA[Total area: 397 sqm
-
-Internal area: 277 sqm
-
-Ext. area: 120 sqm
-
-Bedrooms: 4
-
-Bathrooms: 4+toilet
-
-Parking, furniture
-
-Exclusive four-bedroom apartment of 397sq m, on the fourth floor of Teuta building, in Porto Montenegro super-yacht marina and residential complex.
-
-The apartment has perfect position, with the main terrace of 120 sq m, opening directly towards the marina and overlooking the sea and the entire bay of Tivat.
-
-FEATURES
-
-• Sea and mountain view
-
-• Fully furnished with modern interiors
-
-• 24-hour security and reception
-
-• Communal pool and gymnasium in the building
-
-• Nearby all Village amenities (ATM, pharmacy, hair dresser, day spa, grocery shop)
-
-Designed for nautical living, the residences at Porto Montenegro make the most of the warm, Mediterranean climate.
-
-Open, airy interiors feature high ceilings, large windows and expansive terraces, while the architecture reflects the
-
-historic influences of the Venetian Republic. Internationally acclaimed designer Tino Zervudachi has planned each residence in Porto Montenegro, individually sourcing materials both locally and from around the world.
-
-Rooms are designed with a palette of soft colours, complemented by a mix of stone and hardwood. Lighting, sockets, switch plates and control panels are discreetly incorporated while integrated bookcases and
-
-cupboards in natural timbers or soft paint complete the sense of refined luxury.]]></description>
-    <images>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F1-43.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F2-42.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F3-37.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F4-38.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F5-34.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F6-41.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F7-37.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F8-42.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F9-40.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F10-41.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F11-43.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F12-38.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F13-33.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F14-35.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F15-36.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F16-38.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F17-32.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F18-33.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F19-33.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F20-29.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F21-29.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F22-31.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=vzgx2zg2xcow4f2x.public.blob.vercel-storage.com%2Fwp-content%2Fuploads%2F2020%2F06%2F23-30.jpg&output=jpg&q=85&w=1600&we&cx=0&cy=0&cw=100%25&ch=87%25]]></image>
-    </images>
-    <version>361705edf00dae4b</version>
   </listing>
   <listing>
     <id>sothebys:thea-1bdr-apartment-6</id>
