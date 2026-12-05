@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<listings generated="2026-12-03T11:04:27.575Z" count="882">
+<listings generated="2026-12-05T17:59:54.623Z" count="882">
   <agency>
     <name><![CDATA[Golden Key Real Estate]]></name>
     <email>goldenkey8@yandex.com</email>
@@ -12401,11 +12401,11 @@ The location is quiet and attractive, close to all important amenities. Possibil
     <reference>540567</reference>
     <purpose>sale</purpose>
     <type>apartment</type>
-    <price currency="EUR">75000</price>
+    <price currency="EUR">97300</price>
     <country>ME</country>
     <city><![CDATA[Kolašin]]></city>
     <location><![CDATA[Breza, Kolašin]]></location>
-    <living_area_m2>30</living_area_m2>
+    <living_area_m2>35</living_area_m2>
     <rooms>1</rooms>
     <bathrooms>1</bathrooms>
     <floor><![CDATA[1. fl.]]></floor>
@@ -12441,14 +12441,14 @@ Arrangement is possible regarding rentals on a daily, monthly, and yearly basis.
       <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2F957491e1-c06f-45ab-abb3-aa22da776bdc-lg.webp&output=jpg&q=85&w=1600&we]]></image>
       <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2Fb2ac83d6-8d7d-44e0-865f-fd0820c32944-lg.webp&output=jpg&q=85&w=1600&we]]></image>
     </images>
-    <version>757b1bfabdd09558</version>
+    <version>537f16229c33d4d4</version>
   </listing>
   <listing>
     <id>estitor:540568</id>
     <reference>540568</reference>
     <purpose>sale</purpose>
     <type>apartment</type>
-    <price currency="EUR">125000</price>
+    <price currency="EUR">139050</price>
     <country>ME</country>
     <city><![CDATA[Kolašin]]></city>
     <location><![CDATA[Breza, Kolašin]]></location>
@@ -12489,7 +12489,7 @@ Possibility of agreement regarding renting out on a daily, monthly, and yearly b
       <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2F8e9cbb2a-2880-4cba-b278-a7c923e02220-lg.webp&output=jpg&q=85&w=1600&we]]></image>
       <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2F37d72686-1fec-4274-a5e5-aafb9b103d5d-lg.webp&output=jpg&q=85&w=1600&we]]></image>
     </images>
-    <version>58262abbcc730703</version>
+    <version>293499db36d4f550</version>
   </listing>
   <listing>
     <id>estitor:540576</id>
