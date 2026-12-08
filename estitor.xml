@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<listings generated="2026-12-05T17:59:54.623Z" count="882">
+<listings generated="2026-12-08T13:46:23.277Z" count="881">
   <agency>
     <name><![CDATA[Golden Key Real Estate]]></name>
     <email>goldenkey8@yandex.com</email>
@@ -23507,41 +23507,6 @@ Excellent location, quality construction, and modern standards make this commerc
       <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2Faae4a1a7-ddb3-4944-9b1a-ef526950f084-lg.webp&output=jpg&q=85&w=1600&we]]></image>
     </images>
     <version>629e6a6905f0ce13</version>
-  </listing>
-  <listing>
-    <id>estitor:580367</id>
-    <reference>580367</reference>
-    <purpose>sale</purpose>
-    <type>commercial</type>
-    <price currency="EUR">70000</price>
-    <country>ME</country>
-    <city><![CDATA[Budva]]></city>
-    <location><![CDATA[Rozino, Budva]]></location>
-    <living_area_m2>24</living_area_m2>
-    <floor><![CDATA[Ground Floor]]></floor>
-    <condition><![CDATA[Excellent condition]]></condition>
-    <furnished><![CDATA[Yes]]></furnished>
-    <title lang="me"><![CDATA[Prodaja, poslovni prostor, 24m², Rozino, Budva]]></title>
-    <title lang="en"><![CDATA[Sale, office space, 24m², Rozino, Budva]]></title>
-    <description lang="me"><![CDATA[Poslovni prostor 24 m² – Budva, Rozino (kod Tehno Maxa)
-
-Na prodaju poslovni prostor površine 24 m² na atraktivnoj lokaciji u naselju Rozino, u blizini Tehno Maxa.
-
-Prostor je trenutno u funkciji frizerskog i kozmetičkog salona i prodaje se kompletno namješten, spreman za nastavak rada bez dodatnih ulaganja.
-
-Odlična lokacija, uređena unutrašnjost i postojeća namjena čine ovu nekretninu idealnom za nastavak poslovanja ili kao investiciju za izdavanje.]]></description>
-    <description lang="en"><![CDATA[Commercial space 24 m² – Budva, Rozino (near Tehno Max)
-
-For sale, a commercial space with a surface area of 24 m² in an attractive location in the Rozino neighborhood, in the proximity of Tehno Max.
-
-The space is currently functioning as a hairdressing and beauty salon and is sold completely furnished, ready for continued operation without additional investments.
-
-Excellent location, arranged interior, and existing purpose make this property ideal for continuing business or as an investment for renting out.]]></description>
-    <images>
-      <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2Fc7eb9fcd-ac72-4405-ba21-cf069e49ea39-lg.webp&output=jpg&q=85&w=1600&we]]></image>
-      <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2F0f3380ba-7d53-4aac-9b8e-b27b80c821cb-lg.webp&output=jpg&q=85&w=1600&we]]></image>
-    </images>
-    <version>4b76572bc5602c2a</version>
   </listing>
   <listing>
     <id>estitor:580380</id>
