@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<listings generated="2026-12-08T13:46:23.277Z" count="881">
+<listings generated="2026-12-12T09:48:50.609Z" count="881">
   <agency>
     <name><![CDATA[Golden Key Real Estate]]></name>
     <email>goldenkey8@yandex.com</email>
@@ -18753,7 +18753,7 @@ The planned completion of works is end of 2027.]]></description>
     <reference>557080</reference>
     <purpose>sale</purpose>
     <type>commercial</type>
-    <price currency="EUR">475000</price>
+    <price currency="EUR">450000</price>
     <country>ME</country>
     <city><![CDATA[Budva]]></city>
     <location><![CDATA[Petrovac, Budva]]></location>
@@ -18809,7 +18809,7 @@ An excellent investment opportunity in one of the most sought-after coastal town
       <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2F9c8d0708-0bb8-44cb-83cb-59a3df187be7-lg.webp&output=jpg&q=85&w=1600&we]]></image>
       <image><![CDATA[https://wsrv.nl/?url=content.estitor.com%2F7abcd1a1-5334-45e4-ab6c-84714550d2b8-lg.webp&output=jpg&q=85&w=1600&we]]></image>
     </images>
-    <version>dfe7b3c9211652b0</version>
+    <version>9602627170a37652</version>
   </listing>
   <listing>
     <id>estitor:557412</id>
